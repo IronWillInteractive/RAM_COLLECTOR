@@ -1,0 +1,13 @@
+{
+  "name": "UE5_Blender_Workstation",
+  "description": "Default RAM Collector profile for Unreal Engine 5, Blender, Discord, Chrome, Opera/Opera GX, and Epic Launcher workflows.",
+  "safeMode": true,
+  "extremeModeDefault": false,
+  "extremeMinMB": 180,
+  "notes": [
+    "Known bloat is killed automatically.",
+    "Unknown processes are not killed unless Extreme Review Mode is enabled.",
+    "Core Windows, Defender, Explorer, audio, and display driver containers are protected.",
+    "For deeper Windows debloating, pair with WIN-VIPER: https://github.com/IronWillInteractive/WIN-VIPER"
+  ]
+}
